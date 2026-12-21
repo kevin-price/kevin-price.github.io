@@ -30,7 +30,7 @@
                   <article class="entry">
                     {% assign wordCount = post.content | number_of_words %}
                     {% if post.custom_excerpt %}
-                      {{ post.custom_excerpt }}
+                      {{ post.custom_excerpt | markdownify }}
                     {% elsif post.content contains '<!--end_summary-->' %}
                       {{ post.content | split:'<!--end_summary-->' | first }}
                     {% else %}
@@ -73,7 +73,7 @@
                   <article class="entry">
                     {% assign wordCount = post.content | number_of_words %}
                     {% if post.custom_excerpt %}
-                      {{ post.custom_excerpt }}
+                      {{ post.custom_excerpt | markdownify }}
                     {% elsif post.content contains '<!--end_summary-->' %}
                       {{ post.content | split:'<!--end_summary-->' | first }}
                     {% else %}
