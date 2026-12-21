@@ -98,6 +98,12 @@ p figure {
    text-align: center;
 }
 
+/* Works Cited: hanging indent for every entry under a "## Works Cited" heading */
+.entry #works-cited ~ p {
+    padding-left: 2.5em;
+    text-indent: -2.5em;
+    overflow-wrap: anywhere;   /* lets long URLs wrap on phones */
+}
 
 .content section,
 #site-header, #site-footer {
@@ -279,6 +285,41 @@ header.article h2 {
 
 header.article h2 a {
     color: #000000;
+}
+
+/* ===== HEADING SIZES ===== */
+/* Title on the post page only. The list page's items have .list-group-item, so they are excluded. */
+.article-page:not(.list-group-item) header.article h2 {
+    font-size: 1.875rem;
+    line-height: 1.2;
+    margin-bottom: 0.25rem;
+}
+
+/* Headings inside the article body, each one step smaller than the one above */
+article.entry h1,
+article.entry h2,
+article.entry h3,
+article.entry h4,
+article.entry h5,
+article.entry h6 {
+    font-family: Georgia, serif;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+article.entry h1,
+article.entry h2 { font-size: 1.4rem; }
+article.entry h3 { font-size: 1.1rem; }   /* uppercase, from the existing article h3 rule */
+article.entry h4 { font-size: 0.95rem; }
+article.entry h5,
+article.entry h6 { font-size: 0.875rem; }
+
+@media screen and (max-width: 767px) {
+    .article-page:not(.list-group-item) header.article h2 { font-size: 1.6rem; }
+    article.entry h1,
+    article.entry h2 { font-size: 1.3rem; }
 }
 
 /* Mute and underline links within article text */
