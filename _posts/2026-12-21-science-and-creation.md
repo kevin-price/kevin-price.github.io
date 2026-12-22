@@ -7,14 +7,11 @@ category: Religion
 tags: [Religion, Science]
 slug: science-and-creation
 authors: Kevin Price
-custom_excerpt: "On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying these details with an attitude of faith brings us closer to Christ, the Creator. This process is revelation."
-
 
 ---
 
-*This is a shorter version of a longer essay about the creation. It captures the main points but leaves many questions unanswered; the longer version gives a fuller picture of how science and religion fit together.*
-
 On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying these details with an attitude of faith brings us closer to Christ, the Creator. This process is revelation.
+<!--end_summary-->
 
 The Church’s curriculum teaches, “No scientific discovery disputes the process of the creation as outlined in the scriptures” (*Doctrines of the Gospel* 19). I believe we have, in science, another window into creation: the formation of the universe from the Big Bang, evolution by natural selection, and the emergence of humanity from hominin ancestors. This world only truly makes sense when we incorporate these ideas. And I believe Christ is the author of each of them.
 
@@ -89,6 +86,8 @@ What strikes me about Jacob’s words is how deeply they are rooted in creation 
 I invite you to continue seeking. Study the creation. Let the vastness of it humble you. Let the beauty of it move you. And then, in that spirit of awe and wonder, come unto Christ—the potter at the wheel of natural selection, the one who breathed life into the dust and called it good. He is still calling it good. He is still calling us.
 
 And what he calls us to is his own work, not only the work of the natural world. After calming a storm, Christ asked his disciples, “Where is your faith?” (Luke 8:25). We can answer by following him into the work of creation, becoming co-creators who use our creative energies to make the world a better place, as he does. Our faith and compassion have power to bring about miracles. Like Christ, we can use the creative power of our faith to change our world for the better.
+
+*This is a shorter version of a longer essay about the creation. It captures the main points but leaves many questions unanswered; the longer version gives a fuller picture of how science and religion fit together.*
 
 ## Works Cited
 
