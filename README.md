@@ -102,6 +102,34 @@ When a post is longer than the excerpt threshold, a **— continued —** link i
 
 ---
 
+## Works Cited
+
+Works Cited sections are formatted automatically with a hanging indent: the first line of each entry sits at the margin, and any overflow lines are indented. No plugin, HTML, or front matter is needed. The heading itself acts as the tag:
+
+```markdown
+## Works Cited
+
+Author, First. "Title of the Article." *Publication*, 2026, [www.example.com/article](https://www.example.com/article).
+
+Second, Author. *Title of the Book.* Publisher, 2025.
+```
+
+Jekyll gives this heading the ID `works-cited`, and a rule in `assets/css/main.css` styles every paragraph that follows it:
+
+```css
+.entry #works-cited ~ p {
+    padding-left: 2.5em;
+    text-indent: -2.5em;
+    overflow-wrap: anywhere;   /* lets long URLs wrap on phones */
+}
+```
+
+- Use the exact heading text `Works Cited`.
+- Make it the last section of the post, since any paragraphs after it are indented too.
+- Separate entries with a blank line so that each one is its own paragraph.
+
+---
+
 ## Math Rendering
 
 Posts support LaTeX math via [MathJax](https://www.mathjax.org/). Use standard LaTeX delimiters:
