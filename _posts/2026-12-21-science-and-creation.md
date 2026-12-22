@@ -7,14 +7,14 @@ category: Religion
 tags: [Religion, Science]
 slug: science-and-creation
 authors: Kevin Price
-custom_excerpt: "On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying them with an attitude of faith brings us closer to Christ, the Creator. This process is revelation."
+custom_excerpt: "On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying these details with an attitude of faith brings us closer to Christ, the Creator. This process is revelation."
 
 
 ---
 
 *This is a shorter version of a longer essay about the creation. It captures the main points but leaves many questions unanswered; the longer version gives a fuller picture of how science and religion fit together.*
 
-On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying them with an attitude of faith brings us closer to Christ, the Creator. This process is revelation.
+On January 8, 2013, I sat down for my first lecture in Introduction to Microbiology at Brigham Young University. My professor, Dr. Breakwell, taught us the chemical origins of life, starting from the Big Bang (Breakwell). He did not cite Genesis or mention Adam and Eve, and yet I found myself unexpectedly moved. Since then, studying the scientific details of the creation has filled me with wonder. I believe that studying these details with an attitude of faith brings us closer to Christ, the Creator. This process is revelation.
 
 The Church’s curriculum teaches, “No scientific discovery disputes the process of the creation as outlined in the scriptures” (*Doctrines of the Gospel* 19). I believe we have, in science, another window into creation: the formation of the universe from the Big Bang, evolution by natural selection, and the emergence of humanity from hominin ancestors. This world only truly makes sense when we incorporate these ideas. And I believe Christ is the author of each of them.
 
