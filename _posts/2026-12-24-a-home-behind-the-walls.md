@@ -119,7 +119,7 @@ Saturday, 22 August 2009
 
 <img src="{{ '/resources/a-home-behind-the-walls/apartment-complex.jpg' | relative_url }}" alt="Apartment complex and flooded carport, with people blurred" loading="lazy" style="width:100%;max-width:480px;height:auto;display:block;margin:1em auto;">
 
-Original photograph of the recessed carport, dated 22 August 2009 in the camera metadata. People near the railing have been blurred.
+*Original photograph of the recessed carport, dated 22 August 2009 in the camera metadata. People near the railing have been blurred.*
 
 We stopped by the complex again. Beyond the blue fence, a driveway descended toward an underground carport. At first glance it looked as though the garage had flooded. The dark surface reflected the windows above. Two chairs stood incongruously near the driveway, and discarded plastic lay on the ground. "Is that water?" I asked Moretti. He looked down over the railing. The smell suggested otherwise.
 
@@ -139,7 +139,7 @@ I stopped in front of a rough patch of gray cement. A torn notice bore the Flore
 
 <img src="{{ '/resources/a-home-behind-the-walls/police-notice.jpg' | relative_url }}" alt="Municipal police notice on a cemented doorway" loading="lazy" style="width:100%;max-width:650px;height:auto;display:block;margin:1em auto;">
 
-Municipal police notice, dated 15 September 2009; photograph metadata: 19 September 2009.
+*Municipal police notice, dated 15 September 2009; photograph metadata: 19 September 2009.*
 
 ***Saturday, 26 September 2009***
 
