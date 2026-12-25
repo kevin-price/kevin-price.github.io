@@ -44,13 +44,13 @@ I discovered that an ordinary variable in Python or JavaScript, with fifteen dec
 
 Here is my glitchy Python graph with the standard number of decimal places:
 
-![glitchy_graph](/resources/CoriolisGraphGlitchy.png "The Python graph is glitchy with the standard number of decimal places.")
+![glitchy_graph](/resources/gravity-model/CoriolisGraphGlitchy.png "The Python graph is glitchy with the standard number of decimal places.")
 
 Now, with additional decimal places:
 
-![smooth_graph](/resources/CoriolisGraph.png "The Python graph is smooth with 30 decimal places.")
+![smooth_graph](/resources/gravity-model/CoriolisGraph.png "The Python graph is smooth with 30 decimal places.")
 
-The Python code I wrote to generate these graphs can be found [here](/resources/CoriolisTable.py).
+The Python code I wrote to generate these graphs can be found [here](/resources/CoriolisTable.py.txt).
 
 ##### A Hidden Feature: Querystrings
 
