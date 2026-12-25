@@ -38,7 +38,7 @@ On Friday morning we held our weekly planning session. Moretti introduced me to 
 
 We went shopping at Esselunga, then set out for the appointment. It was one of my first activities in Florence. I had no idea that the address we were heading toward would remain in my memory long after most of the other addresses had faded.
 
-<img src="{{ '/resources/a-home-behind-the-walls/missionary-planner.jpg' | relative_url }}" alt="Redacted missionary planner for July 17, 2009" loading="lazy" style="max-width:100%;height:auto;display:block;margin:1em auto;">
+<img src="{{ '/resources/a-home-behind-the-walls/missionary-planner.jpg' | relative_url }}" alt="Redacted missionary planner for July 17, 2009" loading="lazy" style="width:100%;max-width:650px;height:auto;display:block;margin:1em auto;">
 
 *Original planner photograph, with the family name obscured for privacy.*
 
@@ -117,7 +117,7 @@ Another appointment, another disappointment. I thought of the family's welcome o
 
 Saturday, 22 August 2009
 
-<img src="{{ '/resources/a-home-behind-the-walls/apartment-complex.jpg' | relative_url }}" alt="Apartment complex and flooded carport, with people blurred" loading="lazy" style="max-width:100%;height:auto;display:block;margin:1em auto;">
+<img src="{{ '/resources/a-home-behind-the-walls/apartment-complex.jpg' | relative_url }}" alt="Apartment complex and flooded carport, with people blurred" loading="lazy" style="width:100%;max-width:480px;height:auto;display:block;margin:1em auto;">
 
 Original photograph of the recessed carport, dated 22 August 2009 in the camera metadata. People near the railing have been blurred.
 
@@ -137,7 +137,7 @@ Some of the sealed entrances had been opened again. Moretti spoke with someone n
 
 I stopped in front of a rough patch of gray cement. A torn notice bore the Florentine fleur-de-lis and the words LOCALE SOTTOPOSTO A SEQUESTRO PREVENTIVO. "Preventive seizure," Moretti translated. I photographed it. The notice was dated September 15 and referred to a judicial decree of July 17 — the very day of our first planned visit. I would not discover that coincidence until years later.
 
-<img src="{{ '/resources/a-home-behind-the-walls/police-notice.jpg' | relative_url }}" alt="Municipal police notice on a cemented doorway" loading="lazy" style="max-width:100%;height:auto;display:block;margin:1em auto;">
+<img src="{{ '/resources/a-home-behind-the-walls/police-notice.jpg' | relative_url }}" alt="Municipal police notice on a cemented doorway" loading="lazy" style="width:100%;max-width:650px;height:auto;display:block;margin:1em auto;">
 
 Municipal police notice, dated 15 September 2009; photograph metadata: 19 September 2009.
 
